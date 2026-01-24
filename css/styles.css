@@ -288,7 +288,7 @@
     font-weight: 600;
 }
 
-.tag--vegeterian {
+.tag--vegetarian {
     background-color: #51cf55;
 }
 
@@ -647,10 +647,6 @@ transition: all 0.4s;
     display: flex;
     flex-direction: column;
     gap: 2.4rem;
-}
-
-.footer-link {
-
 }
 
 .footer-link:link,

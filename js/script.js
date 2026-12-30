@@ -34,8 +34,12 @@ const allLinks = document.querySelectorAll("a:link");
 
 allLinks.forEach(function (link) {
   link.addEventListener("click", function(e) {
-    e.preventDefault();
     const href = link.getAttribute("href");
+
+    // Let phone, email, and external links work normally
+    if (!href.startsWith("#")) return;
+
+    e.preventDefault();
 
 // Scroll back to the top
     if (href === "#") 
